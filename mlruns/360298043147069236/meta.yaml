@@ -1,0 +1,9 @@
+artifact_location: file:d:/LearnAI/halden-triage/mlruns/360298043147069236
+creation_time: 1796920633545
+effective_trace_archival_retention: null
+experiment_id: '360298043147069236'
+last_update_time: 1796920633545
+lifecycle_stage: active
+name: halden-complaint-triage
+trace_location: null
+workspace: default

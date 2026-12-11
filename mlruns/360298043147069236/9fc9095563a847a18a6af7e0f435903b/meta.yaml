@@ -1,0 +1,14 @@
+artifact_uri: file:d:/LearnAI/halden-triage/mlruns/360298043147069236/9fc9095563a847a18a6af7e0f435903b/artifacts
+end_time: 1796920634069
+entry_point_name: ''
+experiment_id: '360298043147069236'
+lifecycle_stage: active
+run_id: 9fc9095563a847a18a6af7e0f435903b
+run_name: classical_tfidf_logreg_clean
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796920633744
+status: 3
+tags: []
+user_id: DELL
